@@ -14,3 +14,7 @@ Options
 ## Functionality
 
 * better 'text to speech'
+
+## Naming
+
+D-Score ?? <https://d-score.org/dscore/>
